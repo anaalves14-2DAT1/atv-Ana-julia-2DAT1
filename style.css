@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: linear-gradient(to right, #2c3e50, #000000);
+    color: white;
+}
+
+.conteudo-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.lado-esquerdo {
+    flex: 1;
+}
+
+.lado-direito {
+    flex: 1;
+    text-align: center;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin-top: 20px;
+}
+
+input,
+button {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: DeepSkyBlue;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: MidnightBlue;
+}
+
+.imagem-com-filtro {
+    width: 550px;
+    filter: drop-shadow(0px 10px 20px rgba(107, 208, 255, 0.5));
+}
+
+h1 span {
+    color: #6ed1ff;
+}
